@@ -156,6 +156,7 @@ impl PublishEditor {
             pretty
         };
         self.set_payload(&text);
+        self.cursor = 0;
         Ok(())
     }
 
@@ -842,8 +843,10 @@ mod tests {
         let mut payload = editor("a", one_line, false);
         payload.toggle_json_format().unwrap();
         assert!(payload.payload.starts_with("{\n  \"b\": ["));
-        assert_eq!(payload.cursor, payload.payload.chars().count());
+        assert_eq!(payload.cursor, 0, "the cursor returns to the start");
+        payload.cursor = 5;
         payload.toggle_json_format().unwrap();
+        assert_eq!(payload.cursor, 0);
         assert_eq!(
             payload.payload, one_line,
             "the key order survives the round trip"
