@@ -2,6 +2,13 @@
 
 All notable changes to MATE are recorded here. Entries describe behavior that is implemented and tested; see [ROADMAP.md](ROADMAP.md) for what is still open.
 
+## Unreleased
+
+### Changed
+
+- Publish editor: `Ctrl+F` leaves the cursor at the start of the payload instead of at the end, so the beginning of the formatted JSON is visible.
+- Dependencies: anyhow 1.0.105, clap 4.6.9, regex 1.13.2, rpassword 7.5.5 and unicode-width 0.2.3 (Dependabot #7).
+
 ## 0.10.0 - 2026-11-05
 
 ### Changed

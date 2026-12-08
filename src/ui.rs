@@ -3696,13 +3696,12 @@ mod tests {
         press(&mut state, "{\"a\":1,\"b\":2}");
         handle_key_event(&mut state, ctrl('f'));
         let text = screen(&mut state, 120, 36);
-        for expected in ["\"a\": 1,", "\"b\": 2", "line 4/4", "[Ctrl+F] JSON layout"] {
+        for expected in ["\"a\": 1,", "\"b\": 2", "line 1/4", "[Ctrl+F] JSON layout"] {
             assert!(text.contains(expected), "missing {expected}: {text}");
         }
 
-        // Move up two lines to the "a" line, jump to its end and insert a new key.
-        handle_key(&mut state, KeyCode::Up);
-        handle_key(&mut state, KeyCode::Up);
+        // The cursor starts at the top; move down to the "a" line, jump to its end and insert a digit.
+        handle_key(&mut state, KeyCode::Down);
         handle_key(&mut state, KeyCode::End);
         handle_key(&mut state, KeyCode::Left);
         press(&mut state, "0");

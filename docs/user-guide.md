@@ -288,7 +288,7 @@ With several brokers connected the dialog shows the target broker (`Ctrl+B` chan
 
 `Ctrl+O` in the payload field asks for a file path (`~/` is expanded) and loads the file as the payload, replacing what is there; `Enter` loads, `Esc` cancels. Only UTF-8 text files up to the payload limit are accepted (binary payloads cannot be edited here), one trailing line break is dropped, and a failed load leaves the payload unchanged. The review step applies as usual.
 
-`Ctrl+F` in the payload field switches a JSON payload between the indented form and one line (press it again to go back); the key order is kept.
+`Ctrl+F` in the payload field switches a JSON payload between the indented form and one line (press it again to go back); the key order is kept, and the cursor moves to the start of the payload.
 
 `Ctrl+V` pastes the clipboard into the field (also `Shift+Insert`). MATE reads the system clipboard itself (`wl-paste`, `xclip` or `xsel`; `pbpaste` on macOS, PowerShell on Windows), so it works in terminals that pass `Ctrl+V` through instead of pasting; terminals that paste on their own (`Ctrl+Shift+V`) deliver the text directly. Line breaks of any kind become new lines in the payload. Other one-line fields (filters, searches, the replay path) take a pasted text as typed characters. Unassigned `Ctrl`+letter combinations no longer type the letter.
 
