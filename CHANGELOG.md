@@ -2,7 +2,7 @@
 
 All notable changes to MATE are recorded here. Entries describe behavior that is implemented and tested; see [ROADMAP.md](ROADMAP.md) for what is still open.
 
-## Unreleased
+## 0.10.1 - 2026-12-08
 
 ### Changed
 
