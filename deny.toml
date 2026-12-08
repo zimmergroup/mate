@@ -21,6 +21,7 @@ ignore = [
     { id = "RUSTSEC-2026-0370", reason = "zvariant is unmaintained; reached through the keyring crate" },
     { id = "RUSTSEC-2026-0371", reason = "zbus_names is unmaintained; reached through the keyring crate" },
     { id = "RUSTSEC-2026-0372", reason = "zvariant_derive is unmaintained; reached through the keyring crate" },
+    { id = "RUSTSEC-2026-0543", reason = "chrono is unmaintained; no vulnerability, a replacement (jiff or time) is not yet planned" },
 ]
 
 [licenses]

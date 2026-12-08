@@ -8,6 +8,7 @@ All notable changes to MATE are recorded here. Entries describe behavior that is
 
 - Publish editor: `Ctrl+F` leaves the cursor at the start of the payload instead of at the end, so the beginning of the formatted JSON is visible.
 - Dependencies: anyhow 1.0.105, clap 4.6.9, regex 1.13.2, rpassword 7.5.5 and unicode-width 0.2.3 (Dependabot #7).
+- Dependencies: serde_json 1.0.157 (fixes RUSTSEC-2026-0649, -0650 and -0659), async-executor 1.14.1 and pin-project-lite 0.2.19 (previous versions were yanked). `deny.toml` lists the chrono maintenance notice (RUSTSEC-2026-0543, no vulnerability) with a reason, so `cargo deny` passes again.
 
 ## 0.10.0 - 2026-11-05
 
